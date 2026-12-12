@@ -5,8 +5,14 @@
     "main": "vanilla.js",
     "exports": {
         ".": "./vanilla.js",
-        "./jsx-runtime": "./vanilla.js",
-        "./jsx-dev-runtime": "./vanilla.js"
+        "./jsx-runtime": {
+            "types": "./jsx.d.ts",
+            "import": "./vanilla.js"
+        },
+        "./jsx-dev-runtime": {
+            "types": "./jsx.d.ts",
+            "import": "./vanilla.js"
+        }
     },
     "types": "vanilla.d.ts",
     "keywords": [],
